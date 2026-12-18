@@ -50,6 +50,7 @@ class InventoryOptimizer:
 
         self.optimal_service_level = self.shortage_cost / (self.shortage_cost + self.holding_cost)
 
+        DATA_PATH.mkdir(parents=True, exist_ok=True)
         MODEL_PATH.mkdir(parents=True, exist_ok=True)
         REPORTS_PATH.mkdir(parents=True, exist_ok=True)
 
